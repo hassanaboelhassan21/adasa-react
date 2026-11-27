@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: #fff;
+}
+
+/* Hero background: orange glow + grid lines (in ONE class because both use background-image) */
+.hero-bg {
+  background-image:
+    radial-gradient(circle at 15% 25%, rgb(249 115 22 / 0.14), transparent 40%),
+    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-size: auto, 75px 75px, 75px 75px;
+}
+
+/* Soft glow used behind the newsletter and the footer */
+.soft-glow {
+  background-image: radial-gradient(circle at 50% 30%, rgb(249 115 22 / 0.08), transparent 55%);
+}
+
+/* Orange gradient text */
+.text-gradient {
+  background-image: linear-gradient(90deg, #f97316, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
